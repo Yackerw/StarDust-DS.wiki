@@ -24,7 +24,9 @@ SphereCollisionCheck() - performs a sphere collision check in the world against 
 
 # Structs
 
-## Object: contains information regarding objects. Will not document variables used for internal purposes.
+## Object
+
+contains information regarding objects. Will not document variables used for internal purposes.
 
 position - the objects position, in a Vec3.
 
@@ -62,13 +64,17 @@ layer - the objects collision layer. Used to determine what it can and can't col
 
 
 
-## ObjectPtr: contains a self-NULLing pointer to an object. See: GetObjectPtr, FreeObjectPtr
+## ObjectPtr
+
+contains a self-NULLing pointer to an object. See: GetObjectPtr, FreeObjectPtr
 
 object - pointer to the object. Is set to NULL if object is destroyed.
 
 
 
-## CollisionHit: contains collision information from an intersection.
+## CollisionHit
+
+contains collision information from an intersection.
 
 hitPos - the Vec3 position the intersection occurred at.
 
