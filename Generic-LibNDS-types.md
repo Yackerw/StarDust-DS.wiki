@@ -5,7 +5,9 @@ A new type is introduced: f32. This type casts to int on DS, and float on PC. (A
 ## f32 helper functions
 
 Fixed32ToNative will convert the fixed value to a float on PC, and do nothing on DS.
+
 Angle16ToNative will convert the fixed 16 bit angle value to a float in radians on PC, and do nothing on DS.
+
 NativeToFixed32 will convert the floating point value to a fixed 32 value on PC, and do nothing on DS. Useful primarily for generating meshes, as those utilize exclusively DS formats.
 
 # LibNDS hold overs
