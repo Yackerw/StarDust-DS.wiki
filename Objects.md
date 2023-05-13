@@ -22,9 +22,9 @@ RaycastWorld() - raycasts against all solid objects in the current game state. A
 
 SphereCollisionCheck() - performs a sphere collision check in the world against solid objects. Argument 1 is a pointer to the CollisionSphere (see: collision, structs section). Argument 2 is a layermask for determining what layers to collide with. Argument 3 is an array of CollisionHit structs, for getting output. Argument 4 is the size of argument 3. If argument 4 is 0, it will always return 0. Returns the number of collisions recorded.
 
-## Structs
+# Structs
 
-Object: contains information regarding objects. Will not document variables used for internal purposes.
+## Object: contains information regarding objects. Will not document variables used for internal purposes.
 
 position - the objects position, in a Vec3.
 
@@ -62,22 +62,22 @@ layer - the objects collision layer. Used to determine what it can and can't col
 
 
 
-ObjectPtr: contains a self-NULLing pointer to an object. See: GetObjectPtr, FreeObjectPtr
+## ObjectPtr: contains a self-NULLing pointer to an object. See: GetObjectPtr, FreeObjectPtr
 
 object - pointer to the object. Is set to NULL if object is destroyed.
 
 
 
-CollisionHit: contains collision information from an intersection.
+## CollisionHit: contains collision information from an intersection.
 
-hitPos: the Vec3 position the intersection occurred at.
+hitPos - the Vec3 position the intersection occurred at.
 
-normal: the Vec3 normal of the surface the intersection occurred with.
+normal - the Vec3 normal of the surface the intersection occurred with.
 
-hitObject: pointer to the Object that was hit.
+hitObject - pointer to the Object that was hit.
 
-hitTri: the triangle ID that was hit. Only applicable to type COLLIDER_MESH
+hitTri - the triangle ID that was hit. Only applicable to type COLLIDER_MESH
 
-colliderType: the type of collider that was hit. Valid types are COLLIDER_SPHERE and COLLIDER_MESH.
+colliderType - the type of collider that was hit. Valid types are COLLIDER_SPHERE and COLLIDER_MESH.
 
-penetration: the f32 penetration between the two objects. Not applicable to raycasts.
+penetration - the f32 penetration between the two objects. Not applicable to raycasts.
