@@ -4,4 +4,4 @@ You will need to add things to the arm9 main in order to achieve anything, such 
 
 The default lighting is pure black, so be sure to call SetLightColor, SetAmbientColor, and SetLightDir in order to be able to see anything.
 
-From here, I advise you check out the objects section, as that contains most of the interface for the engine.
+From here, I advise you check out the objects section, as well as the generic LibNDS section, as those contains most of the interface for the engine.
