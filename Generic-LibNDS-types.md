@@ -10,6 +10,10 @@ Angle16ToNative will convert the fixed 16 bit angle value to a float in radians 
 
 NativeToFixed32 will convert the floating point value to a fixed 32 value on PC, and do nothing on DS. Useful primarily for generating meshes, as those utilize exclusively DS formats.
 
+## Working with angles
+
+It is strongly recommended to use angles in the format of mulf32(Fixed32ToNative(degrees * 4096), FixedDegreesToRotation) to ensure parity across platforms. Of course, if you directly input an angle16 you can also use Angle16ToNative(value).
+
 # LibNDS hold overs
 
 m4x4 is maintained from LibNDS, using f32 values.
