@@ -60,6 +60,8 @@ FinalizeSprites() - call this in your main loop.
 
 SetBackgroundTile() - sets background tile for rendering. Argument 1 is x integer offset for the tile. Argument 2 is y integer offset for the tile. Argument 3 is the tile ID to set there.
 
+SetupCameraMatrix() - updates the camera for the current values. Usually not necessary to be called unless you're rendering models outside of objects.
+
 # Structs
 
 These cover all structs relating to rendering with data meant to be exposed to the user.
@@ -99,3 +101,4 @@ texScaleX - currently unimplemented
 texScaleY - currently unimplemented
 
 emission - sets emissive color for the material. Currently unimplemented on PC.
+
