@@ -1,6 +1,20 @@
+# Global variables
+
+This section will cover global variables regarding rendering.
+
+cameraPosition - Vec3 position for the camera.
+
+cameraRotation - Quaternion rotation for the camera.
+
+cameraFOV - f32 angle16 FOV value for the camera.
+
+cameraNear - f32 camera near plane value.
+
+cameraFar - f32 camera far plane value.
+
 # Functions
 
-This first section will cover relevant functions for the rendering portion of StarDust, and document them.
+This second section will cover relevant functions for the rendering portion of StarDust, and document them.
 
 LoadModel() - function accepts a file path, in the form of "nitro:/" or "fat:/" to load a .sdm model. Returns pointer to Model. Will automatically load required textures if in the same directory. Be sure to DestroyModel() it when you're done.
 
