@@ -12,9 +12,9 @@ NativeToFixed32 will convert the floating point value to a fixed 32 value on PC,
 
 # LibNDS hold overs
 
-m4x4 is maintained from LibNDS
+m4x4 is maintained from LibNDS, using f32 values.
 
-sinLerp, cosLerp, tanLerp, acosLerp, and asinLerp are all maintained.
+sinLerp, cosLerp, tanLerp, acosLerp, and asinLerp are all maintained, using f32 values.
 
 f32tofloat and floattof32 do nothing on PC, if you need to convert to/from f32 or float on PC you should use the f32 helper functions instead.
 
