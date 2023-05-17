@@ -116,3 +116,8 @@ texScaleY - currently unimplemented
 
 emission - sets emissive color for the material. Currently unimplemented on PC.
 
+## Model
+
+defaultOffset - Vec3, used to restore object positioning to how it was before exporting.
+
+defaultScale - f32, used to restore object scale to how it was before exporting.
