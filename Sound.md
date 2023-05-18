@@ -14,7 +14,7 @@ UpdateMusicBuffer() - must be called once per frame to update the music.
 
 LoadWav() - loads a wav for sound effect playing. Argument is file path. Returns pointer to SoundEffect struct.
 
-LoadWavAsync() - loads a wav for sound effect playing asynchronously. Argument 1 is file path. Argument 2 is callback once the wav is finished loading, with the following 2 arguments: void* userData, and SoundEffect* sound. sound will be NULL if it fails to load for any given reason. Argument 3 is pointer to userdata to be passed into the callback. Ensure this isn't on the stack.
+LoadWavAsync() - loads a wav for sound effect playing asynchronously. Argument 1 is file path. Argument 2 is callback once the wav is finished loading, with the following 2 arguments: void* userData, and SoundEffect* sound. sound will be NULL if it fails to load for any given reason. Argument 3 is pointer to userdata to be passed into the callback. Ensure this isn't on the stack. Returns int asynchronous file identifier.
 
 DestroySound() - frees a SoundEffect from memory. Argument is pointer to SoundEffect. Completely free()s it.
 
