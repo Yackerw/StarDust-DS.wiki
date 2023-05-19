@@ -92,6 +92,10 @@ SetBackgroundTile() - sets background tile for rendering. Argument 1 is x intege
 
 SetupCameraMatrix() - updates the camera for the current values. Usually not necessary to be called unless you're rendering models outside of objects.
 
+CacheModel() - optimizes model for DS rendering. Called natively on .sdm models, only necessary for code generated models.
+
+FreeModelKeepCache() - frees a models assets but returns a new model that only consists of the cache and other necessary rendering components, saving on RAM. NOTE: WILL NOT FREE ANYTHING BUT THE MODEL ITSELF FOR CODE GENERATED MODELS
+
 # Structs
 
 These cover all structs relating to rendering with data meant to be exposed to the user.
@@ -105,6 +109,8 @@ speed - set this to adjust the animations speed. f32 value.
 currAnimation - the currently playing animation. Don't set this manually!
 
 loop - boolean that determines whether or not the current/last queued animation will loop.
+
+paused - boolean that pauses the animator.
 
 ## SDMaterial
 
