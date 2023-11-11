@@ -52,6 +52,8 @@ sphereCol - objects sphere collider. CollisionSphere ptr. Unaffected by objects 
 
 meshCol - objects mesh collider. MeshCollider ptr. Affected by objects scale. See: MeshColliderFromMesh (collision page)
 
+boxCol - objects box collider. CollisionBox ptr. Unaffected by objects scale.
+
 flags - an unsigned int, not used by the internal systems. Intended for custom use by objects.
 
 solid - indicates whether or not the object should respect collision detection.
