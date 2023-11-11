@@ -1,7 +1,7 @@
-#Design paradigms
+# Design paradigms
 Host is always node 0 for clients. Clients do not technically have any knowledge of each other besides whether or not they're connected to the host. This means they can not directly send packets to each other, for example.
 
-#Functions
+# Functions
 InitializeNetworking() - argument 1 is the maximum number of clients that can connect. Argument 2 is the maximum number of "important" packets that can be remembered at once. If more are sent than can be held, the connection will be terminated. How many you need will depend on your game, just bear in mind RAM goes up exponentially as you increase both of these. Does a lot of boilerplate initialization and also initialized defaultNetInstance. Must be called even if you use your own NetworkInstance.
 
 CreateNetworkInstance() - argument 1 is the maximum number of clients that can connect. Argument 2 is the maximum number of "important" packets that can be remembered at once. If more are sent than can be held, the connection will be terminated. Returns a NetworkInstance pointer. In most cases, you will probably find defaultNetInstance to be able to handle all you need and won't need this function.
@@ -31,9 +31,9 @@ CloseConn() - closes the connection to a client, or to the host. Argument 1 is t
 #Global values
 defaultNetInstance - this is the default networking instance used by the engine. You are free to create others, but object related networking functions will expect to use this one, so it's recommended to use this one.
 
-#Structs
+# Structs
 
-##NetworkInstance
+## NetworkInstance
 For the most part, you don't need to worry about this struct. You mostly just pass it into networking functions, with a few exceptions:
 
 int maxClients - indicates how many clients it can hold. DO NOT WRITE TO THIS
