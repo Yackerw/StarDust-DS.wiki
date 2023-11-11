@@ -6,7 +6,13 @@ ProcessObjects() - used in the main game loop to update the engine state.
 
 AddObjectType() - used to register new object types, to spawn later with CreateObject(). Returns an ID and takes arguments for the Update function, Start function, Collision function, LateUpdate function, and Destroy functions for the object type. All of the arguments are NULLable. All functions except Collision take a single argument, being the pointer to the object. Update is run once per frame. Start is run when an object is first created. Collision is run when an object collides with another, return false to cancel the collision or true to let it proceed. Its first argument should be the pointer to the object, and the second argument should be a pointer to a CollisionHit struct. See the structs section for more info.
 
-CreateObject() - spawns an object in the world. First argument is the type ID, returned by AddObjectType. Second argument is a pointer to a Vec3 position the object will spawn at. See: Math section, structs for more information.
+Addendum to AddObjectType() - networking functions -
+networkCreateSend - argument 1 is object, argument 2 is a void** pointer--set [0] to the pointer to the data you wish to send, argument 3 is an int* pointer--set [0] to the length of the data you wish to send.
+networkCreateReceive - argument 1 is object, argument 2 is a void* pointer--this is a pointer to the received data, argument 3 is an int, indicating how much data was received.
+networkPacketReceive - argument 1 is object, argument 2 is void* pointer--this is a pointer to the received data, argument 3 is an int, indicating how much data was received, argument 4 is the node of the player sending the packet, argument 5 is the packet type defined by the packet sender.
+networked - indicates whether or not the object should be synced by the network. If true, then by default it will not spawn if attempted to be created by a client unless authorized by the server.
+
+CreateObject() - spawns an object in the world. First argument is the type ID, returned by AddObjectType. Second argument is a pointer to a Vec3 position the object will spawn at. Third argument is whether or not to force the object to spawn regardless of network & client status--primarily used by the networking segment of stardust. See: Math section, structs for more information.
 
 DestroyObject() - destroys an object from the world. Argument is Object pointer. Do note that this function will not fully destroy the object until end of frame.
 
