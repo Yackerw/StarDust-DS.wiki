@@ -1,6 +1,8 @@
 # Design paradigms
 Host is always node 0 for clients. Clients do not technically have any knowledge of each other besides whether or not they're connected to the host. This means they can not directly send packets to each other, for example.
 
+When allocating clients for the host to have, bear in mind the host themself technically occupy a client slot. So, for example, 4 clients means you can have the server plus 3 connected clients.
+
 # Functions
 InitializeNetworking() - argument 1 is the maximum number of clients that can connect. Argument 2 is the maximum number of "important" packets that can be remembered at once. If more are sent than can be held, the connection will be terminated. How many you need will depend on your game, just bear in mind RAM goes up exponentially as you increase both of these. Does a lot of boilerplate initialization and also initialized defaultNetInstance. Must be called even if you use your own NetworkInstance.
 
