@@ -37,12 +37,19 @@ defaultNetInstance - this is the default networking instance used by the engine.
 For the most part, you don't need to worry about this struct. You mostly just pass it into networking functions, with a few exceptions:
 
 int maxClients - indicates how many clients it can hold. DO NOT WRITE TO THIS
+
 bool host - indicates whether or not you're the host of the session
+
 bool* clientsUsed - indicates which client slots are connected to.
+
 int clientNode - indicates which node you are as a client. Set to -1 if you are host.
+
 bool active - indicates whether or not this instance is active and functional at all. If set to false, assume it's in single player mode.
 
 void (*gameLayerJoinSend)(int, NetworkInstance*) - function pointer that's executed when a client connects to the host, from the hosts perspective. Argument 1 is the node of the client that connected, argument 2 is the NetworkInstance the connection occurred on.
+
 void (*gameLayerJoinReceive)(NetworkInstance*) - function pointer that's executed when a client connects to the host, from the connecting clients perspective. Argument 1 is the NetworkInstance connected on.
+
 void (*gameLayerJoinOthers)(int, NetworkInstance*) - function pointer that's executed when a client connects to the host, from the clients not involved in the connection transaction perspective. Argument 1 is the node connected, argument 2 is the NetworkInstance it occurred on.
+
 void (*gameLayerDisconnect)(int, int, NetworkInstance*) - argument 1 is the node disconnected, argument 2 is the reason, argument 3 is the NetworkInstance it occurred on. Occurs for server and all clients.
