@@ -31,6 +31,8 @@ PacketSend() - argument 1 is the pointer to data to be sent. Argument 2 is the l
 
 CloseConn() - closes the connection to a client, or to the host. Argument 1 is the node to disconnect, argument 2 is the reason (this is mostly up to user input for you to define custom disconnection reasons--only 0 is used by the built in networking functions), argument 3 is the NetworkInstance to use.
 
+SyncObjectPacketSend() - sends a packet to be associated with a networked object. Argument 1 is the object. Argument 2 is the data to send. Argument 3 is the length of the data. Argument 4 is the "type" of the packet--this is just used to help you differentiate between what data is being parsed when receiving it. Argument 5 is whether or not the packet is "important"--see PacketSendAll or PacketSend.
+
 
 #Global values
 defaultNetInstance - this is the default networking instance used by the engine. You are free to create others, but object related networking functions will expect to use this one, so it's recommended to use this one.
