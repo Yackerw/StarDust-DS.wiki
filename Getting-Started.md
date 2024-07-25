@@ -8,6 +8,8 @@ The default lighting is pure black, so be sure to call SetLightColor, SetAmbient
 
 From here, I advise you check out the objects section, as well as the generic LibNDS section, as those contains most of the interface for the engine.
 
+For windows builds, please ensure to copy the "shaders" folder to the output.
+
 # Files
 
 All code for loading files anticipates it to be in the format the DS would expect; i.e. it should begin with either "nitro:/" for nitroFS, "fat:/" for the flash card SD card, or "sd:/" for the DSi SD.
