@@ -10,6 +10,8 @@ From here, I advise you check out the objects section, as well as the generic Li
 
 For windows builds, please ensure to copy the "shaders" folder to the output, and the relevant dll files from VSDeps.
 
+Check out the example project for an easier time understanding the basics: https://github.com/Yackerw/StarDust-Example
+
 # Files
 
 All code for loading files anticipates it to be in the format the DS would expect; i.e. it should begin with either "nitro:/" for nitroFS, "fat:/" for the flash card SD card, or "sd:/" for the DSi SD.
