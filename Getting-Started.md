@@ -8,7 +8,7 @@ The default lighting is pure black, so be sure to call SetLightColor, SetAmbient
 
 From here, I advise you check out the objects section, as well as the generic LibNDS section, as those contains most of the interface for the engine.
 
-For windows builds, please ensure to copy the "shaders" folder to the output.
+For windows builds, please ensure to copy the "shaders" folder to the output, and the relevant dll files from VSDeps.
 
 # Files
 
