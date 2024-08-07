@@ -34,7 +34,7 @@ CloseConn() - closes the connection to a client, or to the host. Argument 1 is t
 SyncObjectPacketSend() - sends a packet to be associated with a networked object. Argument 1 is the object. Argument 2 is the data to send. Argument 3 is the length of the data. Argument 4 is the "type" of the packet--this is just used to help you differentiate between what data is being parsed when receiving it. Argument 5 is whether or not the packet is "important"--see PacketSendAll or PacketSend.
 
 
-#Global values
+# Global values
 defaultNetInstance - this is the default networking instance used by the engine. You are free to create others, but object related networking functions will expect to use this one, so it's recommended to use this one.
 
 # Structs
